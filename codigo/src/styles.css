@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-anthracite: #26282b;
+  --color-beige: #e9dfcf;
+  --color-sand: #e4ded3;
+  --color-paper: #f7f5f1;
+  --color-mist: #efedea;
+  --color-stone: #66625c;
+  --color-gold: #b8995a;
+  --font-sans: Inter, Roboto, system-ui, sans-serif;
+}
+
+body { background: var(--color-paper); color: var(--color-anthracite); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--color-gold); outline-offset: -2px; }
