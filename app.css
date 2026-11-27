@@ -192,6 +192,9 @@
   }
 }
 @layer utilities {
+  .visible {
+    visibility: visible;
+  }
   .sr-only {
     position: absolute;
     width: 1px;
@@ -205,6 +208,9 @@
   }
   .fixed {
     position: fixed;
+  }
+  .static {
+    position: static;
   }
   .sticky {
     position: sticky;
