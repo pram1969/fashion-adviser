@@ -1,4 +1,4 @@
-const CACHE = 'fashion-adviser-ef787e8e3a'
+const CACHE = 'fashion-adviser-63249dfb4a'
 const FILES = ['./', './index.html', './app.js', './app.css', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable.png']
 
 self.addEventListener('install', (event) => {
